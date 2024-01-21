@@ -48,7 +48,7 @@ export const getJobs = async (params?: GetJobsParams): Promise<Job[]> => {
 
 export const convertJobObjectToStrings = (job: Job) => {
 
-    const { applications, description, min_salary_usd, max_salary_usd, title, company, degree_required, technologies, location_iso, link } = job
+    const { applications, description, min_salary_usd, max_salary_usd, title, company, degree_required, technologies, location_iso, url } = job
     return `
         Name of Company:
         ${company}
@@ -73,7 +73,7 @@ export const convertJobObjectToStrings = (job: Job) => {
         ${location_iso}
 
         link to Job:
-        ${link}
+        ${url}
         `
 
 }
