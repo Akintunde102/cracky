@@ -22,12 +22,12 @@ const SearchForm: React.FC<SearchFormProps> = ({ onSubmit }) => {
                 placeholder="Search..."
                 value={query}
                 onChange={handleInputChange}
-                className="border p-2 rounded mb-4"
+                className="border p-2 rounded mb-4 w-full"
                 cols={60}
                 rows={10}
             />
             <button type="submit" className="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 w-full">
-                Search
+                Send
             </button>
         </form>
     );

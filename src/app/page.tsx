@@ -62,7 +62,7 @@ export default function Home() {
           {isLoading
             ? <p className="text-center">loading....</p>
             : (
-              <><h1 className="text-2xl font-bold mb-4">Ask Cracky</h1>
+              <><h1 className="text-2xl font-bold mb-4">Ask Cracky 🤠</h1>
                 <SearchForm onSubmit={handleSearch} />
               </>)
           }
